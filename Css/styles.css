@@ -1,0 +1,291 @@
+.top-bar {
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}
+.btn-light {
+  background-color: #fff;
+  color: #212529;
+  border-color: #dee2e6;
+}
+.btn-light1 {
+  background-color: #fff;
+  color: #212529;
+  border-color: #dee2e6;
+}
+.btn-light2 {
+  background-color: #fff;
+  color: #212529;
+  border-color: #dee2e6;
+}
+.btn-light3 {
+  background-color: #fff;
+  color: #212529;
+  border-color: #dee2e6;
+}
+.btn-light4 {
+  background-color: #fff;
+  color: #212529;
+  border-color: #dee2e6;
+}
+.btn-light5 {
+  background-color: #fff;
+  color: #212529;
+  border-color: #dee2e6;
+}
+.btn-light6 {
+  background-color: #fff;
+  color: #212529;
+  border-color: #dee2e6;
+}
+.btn-light7 {
+  background-color: #fff;
+  color: #212529;
+  border-color: #dee2e6;
+}
+.btn-light8 {
+  background-color: #fff;
+  color: #212529;
+  border-color: #dee2e6;
+}
+.btn-light9 {
+  background-color: #fff;
+  color: #212529;
+  border-color: #dee2e6;
+}
+.btn-light10 {
+  background-color: #fff;
+  color: #212529;
+  border-color: #dee2e6;
+}
+:root {
+  --primary: #6610f2;
+  --qrafit-boz: #2f2f2f;
+  --sari-accent: #ffd700;
+  --zeytun-yasil: #6b8e23;
+  --narinci: #ffa500;
+  --Tünd-zeytun-boz: #3e4e42;
+  --Pastel-Yaşıl: #a8d5ba;
+  --Pale-Rose: #f4c2c2;
+  --Lavanda-Boz: #6d6a7c;
+  --Neon-Yaşıl: #afff00;
+  --Tünd-Qırmızı-Boz: #3c2f2f;
+  --Kobalt-Mavi: #2f5da0;
+  --Tünd-Beton-Boz: #1c1c1c;
+  --Tünd-Qırmızı: #b22222;
+  --Qara-Boz: #1f2a44;
+  --Qızılı-Bej: #d4bfaa;
+  --Tünd-Qəhvəyi: #4e342e;
+  --Təbii-Yaşıl: #6daa6c;
+  --Tünd-Zeytun: #3c4f3f;
+  --Limon-Sarı: #e6e36a;
+  --Lavanda-Bənövşəyi: #d6cdea;
+}
+.bg-primary,
+.btn-primary {
+  background-color: var(--primary) !important;
+}
+.bg-qrafit-boz,
+.btn-qrafit-boz {
+  background-color: var(--qrafit-boz) !important;
+}
+.bg-zeytun-yasil,
+.btn-zeytun-yasil {
+  background-color: var(--zeytun-yasil);
+}
+.bg-tund-zeytun-boz,
+.btn-tund-zeytun-boz {
+  background-color: var(--Tünd-zeytun-boz);
+}
+.bg-tund-qirmizi-boz,
+.btn-tund-qirmizi-boz {
+  background-color: var(--Tünd-Qırmızı-Boz);
+}
+.bg-lavanda-boz,
+.btn-lavanda-boz {
+  background-color: var(--Lavanda-Boz);
+}
+.bg-Tünd-Beton-Boz,
+.btn-Tünd-Beton-Boz {
+  background-color: var(--Tünd-Beton-Boz);
+}
+.bg-Qara-Boz,
+.btn-Qara-Boz {
+  background-color: var(--Qara-Boz);
+}
+.bg-Tünd-Qəhvəyi,
+.btn-Tünd-Qəhvəyi {
+  background-color: var(--Tünd-Qəhvəyi);
+}
+.bg-Tünd-Zeytun,
+.btn-Tünd-Zeytun {
+  background-color: var(--Tünd-Zeytun);
+}
+.bg-Lavanda-Bənövşəyi,
+.btn-Lavanda-Bənövşəyi {
+  background-color: var(--Lavanda-Boz);
+}
+.btn-sari-accent {
+  background-color: var(--sari-accent);
+}
+.btn-narinci-accent {
+  background-color: var(--narinci);
+}
+.btn-pastel-yasil {
+  background-color: var(--Pastel-Yaşıl);
+}
+.btn-pale-rose {
+  background-color: var(--Pale-Rose);
+}
+.btn-neon-yasil {
+  background-color: var(--Neon-Yaşıl);
+}
+.btn-Kobalt-Mavi {
+  background-color: var(--Kobalt-Mavi);
+}
+.btn-Tünd-Qırmızı {
+  background-color: var(--Tünd-Qırmızı);
+}
+.btn-Qızılı-Bej {
+  background-color: var(--Qızılı-Bej);
+}
+.btn-Təbii-Yaşıl {
+  background-color: var(--Təbii-Yaşıl);
+}
+.btn-Limon-Sarı {
+  background-color: var(--Limon-Sarı);
+}
+.navbar-brand {
+  color: var(--primary);
+}
+.btn-light i {
+  color: var(--primary);
+}
+.btn-light1 i {
+  color: var(--sari-accent);
+}
+.btn-light2 i {
+  color: var(--narinci);
+}
+.btn-light3 i {
+  color: var(--Pastel-Yaşıl);
+}
+.btn-light4 i {
+  color: var(--Pale-Rose);
+}
+.btn-light5 i {
+  color: var(--Neon-Yaşıl);
+}
+.btn-light6 i {
+  color: var(--Kobalt-Mavi);
+}
+.btn-light7 i {
+  color: var(--Tünd-Qırmızı);
+}
+.btn-light8 i {
+  color: var(--Qızılı-Bej);
+}
+.btn-light9 i {
+  color: var(--Təbii-Yaşıl);
+}
+.btn-light10 i {
+  color: var(--Limon-Sarı);
+}
+.slider_nav {
+  max-height: 300px;
+  overflow-y: auto;
+}
+.slider_nav .nav-link.active {
+  background-color: #0d6efd; /* Bootstrap primary */
+  color: white;
+}
+@media (min-width: 1200px) {
+  .slider_nav {
+    max-height: 350px;
+  }
+}
+@media (min-width: 1400px) {
+  .slider_nav {
+    max-height: 400px;
+  }
+}
+.img-wrap {
+  position: relative;
+  padding: 1rem;
+}
+.img-wrap span {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+}
+.info-wrap {
+  padding: 1rem 1.2rem;
+}
+.info-wrap .title {
+  display: block;
+  text-decoration: none;
+  color: #51585e;
+}
+.price-wrap .price-discount {
+  font-size: 1.2rem;
+}
+.img-wrap {
+  height: 240px;
+  text-align: center;
+}
+.img-wrap img {
+  height: 100%;
+  width: auto;
+  max-width: 100%;
+  object-fit: cover;
+}
+.breadcrumb a {
+  color: #fff;
+  opacity: 0.9;
+}
+.breadcrumb .breadcrumb-item {
+  color: #fff;
+}
+.breadcrumb-item + .breadcrumb-item::before {
+  color: #fff;
+}
+/* gallery */
+
+.gallery-wrap .thumbs-wrap {
+  text-align: center;
+}
+.gallery-wrap .thumbs-wrap a {
+  width: 60px;
+  height: 60px;
+  border: 1px solid #dee2e6;
+  border-radius: 0.4rem;
+  margin: 3px;
+  display: inline-block;
+  overflow: hidden;
+}
+.gallery-wrap .img-big-wrap img {
+  max-width: 100%;
+}
+.gallery-wrap .thumbs-wrap img {
+  max-width: 100%;
+  height: 100%;
+  object-fit: cover;
+  cursor: zoom-in;
+}
+.checked {
+  color: orange;
+}
+
+.carousel-item {
+  width: 100%;
+  height: 100%;
+}
+.tacir {
+  width: 100%;
+}
+/* .tebriz {
+  padding-right: 50px;
+  display: none;
+} */
+.teymur {
+  width: 100%;
+}
